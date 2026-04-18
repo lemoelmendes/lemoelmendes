@@ -1,16 +1,18 @@
-## Hi there 👋
+# Fala aí 👋
 
-<!--
-**lemoelmendes/lemoelmendes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedor focado em backend, atualmente construindo projetos com .NET.
 
-Here are some ideas to get you started:
+## 🚀 Objetivo
+Entrar na área de desenvolvimento backend e evoluir construindo APIs e sistemas reais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Stack
+- C#
+- .NET
+- SQL Server
+- Git
+
+## 📌 Projetos em destaque
+(Em breve)
+
+## 📫 Contato
+- LinkedIn: [Lemoel Mendes](https://www.linkedin.com/in/lemoelmendes/)
